@@ -1,0 +1,12 @@
+streamlit
+pandas
+scikit-learn
+requests
+python-dotenv
+google-genai
+sqlalchemy
+psycopg2-binary
+bcrypt
+fastapi
+uvicorn
+python-multipart
